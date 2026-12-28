@@ -1,12 +1,12 @@
 .{
     .name = .mbedtls,
     .fingerprint = 0x841b00c247548313,
-    .version = "3.6.6",
+    .version = "3.6.8",
     .minimum_zig_version = "0.15.1",
     .dependencies = .{
         .mbedtls = .{
-            .url = "git+https://github.com/Mbed-TLS/mbedtls.git?ref=v3.6.6#0bebf8b8c7f07abe3571ded48a11aa907a1ffb20",
-            .hash = "N-V-__8AAI1FmQLj92go7nR7_J6kwr-7uYyuitngGqydvWkd",
+            .url = "git+https://github.com/Mbed-TLS/mbedtls.git?ref=v3.6.8#82e69999f91126589a28b70dd75b69fbcabe2711",
+            .hash = "N-V-__8AAJiVmgK8m52FlgB-3nQfNv4JiOPOA4rdnbtfFuq8",
         },
     },
     .paths = .{
